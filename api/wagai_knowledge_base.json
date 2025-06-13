@@ -1,0 +1,255 @@
+{
+    "organization": {
+        "name": "XAYDUNGTUONGLAI",
+        "former_name": "XAYDUNGTUONGLAI WAG",
+        "slogan": "Kết nối yêu thương, lan tỏa hy vọng",
+        "mission": "Xây dựng tương lai bền vững cho cộng đồng Việt Nam thông qua công nghệ và lòng nhân ái",
+        "vision": "Trở thành nền tảng từ thiện công nghệ hàng đầu, kết nối trái tim và lan tỏa yêu thương",
+        "database": "jeysqdeq_wag",
+        "established": "2024",
+        "type": "Nền tảng từ thiện công nghệ"
+    },
+    "core_activities": {
+        "education": {
+            "title": "Giáo dục - Xây dựng trường học",
+            "description": "Xây dựng và cải tạo cơ sở giáo dục vùng sâu vùng xa",
+            "key_projects": [
+                {
+                    "code": "TS0006",
+                    "name": "Nhà vệ sinh sạch THPT Trần Hưng Đạo - TPHCM",
+                    "target_amount": 62850000,
+                    "current_amount": 62000,
+                    "supporters": 15,
+                    "progress": 0.1,
+                    "priority": "HIGH",
+                    "location": "TP.HCM"
+                },
+                {
+                    "code": "TS0003",
+                    "name": "Nhà vệ sinh sạch TH Hưng Mỹ A - Trà Vinh",
+                    "target_amount": 58850000,
+                    "current_amount": 222000,
+                    "supporters": 8,
+                    "progress": 0.38,
+                    "priority": "HIGH",
+                    "location": "Trà Vinh"
+                },
+                {
+                    "code": "TS0005",
+                    "name": "Nhà vệ sinh sạch THPT Tiểu Cần - Trà Vinh",
+                    "target_amount": 58850000,
+                    "current_amount": 27650000,
+                    "supporters": 42,
+                    "progress": 47,
+                    "priority": "MEDIUM",
+                    "location": "Trà Vinh"
+                },
+                {
+                    "name": "Xây trường học sạch vùng cao",
+                    "target_amount": 1000000000,
+                    "location": "Lào Cai - Sa Pa",
+                    "priority": "HIGH",
+                    "description": "Dự án xây dựng 5 phòng học, nhà vệ sinh sạch, sân chơi an toàn và hệ thống nước sạch"
+                }
+            ]
+        },
+        "healthcare": {
+            "title": "Y tế - Chăm sóc sức khỏe",
+            "description": "Hỗ trợ y tế và chăm sóc sức khỏe cho cộng đồng",
+            "key_projects": [
+                {
+                    "name": "Phẫu thuật tim miễn phí cho trẻ em nghèo",
+                    "target_amount": 2000000000,
+                    "location": "Bệnh viện Nhi Đồng",
+                    "priority": "HIGH",
+                    "duration": "2025-09-01 đến 2025-11-30"
+                },
+                {
+                    "name": "Chăm sóc người già neo đơn",
+                    "location": "Viện dưỡng lão Hạnh Phúc, Q.Bình Thạnh",
+                    "max_participants": 50,
+                    "event_date": "2025-06-15"
+                }
+            ]
+        },
+        "disaster_relief": {
+            "title": "Cứu trợ thiên tai",
+            "description": "Hỗ trợ khẩn cấp cho vùng thiên tai",
+            "key_projects": [
+                {
+                    "name": "Thiện nguyện vùng lũ miền Trung",
+                    "target_amount": 500000000,
+                    "location": "Miền Trung",
+                    "duration": "2025-07-15 đến 2025-08-15",
+                    "priority": "HIGH"
+                },
+                {
+                    "name": "Cứu trợ đồng bào miền núi",
+                    "target_amount": 300000000,
+                    "location": "Hà Giang",
+                    "duration": "2025-10-15 đến 2025-12-15",
+                    "priority": "MEDIUM"
+                }
+            ]
+        },
+        "social_welfare": {
+            "title": "Phúc lợi xã hội",
+            "description": "Hỗ trợ các nhóm yếu thế trong xã hội",
+            "key_projects": [
+                {
+                    "name": "Tặng quà trẻ em mồ côi",
+                    "target_amount": 200000000,
+                    "location": "TP.HCM",
+                    "max_participants": 100,
+                    "duration": "2025-06-20 đến 2025-07-20"
+                },
+                {
+                    "name": "Phát cơm từ thiện",
+                    "location": "Công viên 23/9, Q.1, TP.HCM",
+                    "max_participants": 100,
+                    "event_date": "2025-06-20"
+                },
+                {
+                    "name": "Xây dựng nhà tình thương",
+                    "location": "Xã Tà Van, Sa Pa, Lào Cai",
+                    "max_participants": 30,
+                    "duration": "2025-07-01 đến 2025-07-03"
+                }
+            ]
+        }
+    },
+    "technology_features": {
+        "donation_system": {
+            "momo": {
+                "partner_code": "MOMOBKUN20180529",
+                "environment": "sandbox",
+                "status": "active"
+            },
+            "vnpay": {
+                "tmn_code": "9IPYUABB",
+                "environment": "sandbox",
+                "status": "active"
+            },
+            "bank_transfer": {
+                "status": "active",
+                "verification": "manual"
+            },
+            "real_time_tracking": true
+        },
+        "charity_shop": {
+            "categories": [
+                "Thực phẩm hữu cơ",
+                "Đồ thủ công",
+                "Quần áo",
+                "Phụ kiện"
+            ],
+            "profit_allocation": "100% cho từ thiện",
+            "product_sources": [
+                "Làng nghề truyền thống",
+                "Nông dân địa phương",
+                "Thủ công mỹ nghệ"
+            ]
+        },
+        "blog_system": {
+            "features": [
+                "SEO optimization",
+                "View tracking",
+                "Real-time updates"
+            ],
+            "content_types": [
+                "Project updates",
+                "Impact stories",
+                "Transparency reports"
+            ],
+            "interaction": "High community engagement"
+        },
+        "event_management": {
+            "features": [
+                "Registration system",
+                "Participant tracking",
+                "Schedule management"
+            ],
+            "types": [
+                "Volunteer events",
+                "Fundraising",
+                "Community activities"
+            ]
+        },
+        "ai_assistant": {
+            "name": "WAGAI",
+            "full_name": "Wise AI for Good Actions Initiative",
+            "capabilities": [
+                "Real-time data analysis",
+                "Personalized advice",
+                "Intent detection",
+                "Smart suggestions",
+                "24/7 support"
+            ],
+            "technology": "Google Gemini API",
+            "languages": [
+                "Vietnamese"
+            ]
+        }
+    },
+    "priority_regions": [
+        {
+            "name": "Miền Trung",
+            "focus": "Cứu trợ thiên tai, hỗ trợ lũ lụt",
+            "priority": "HIGH"
+        },
+        {
+            "name": "Tây Bắc (Lào Cai, Hà Giang)",
+            "focus": "Giáo dục vùng cao, cơ sở hạ tầng",
+            "priority": "HIGH"
+        },
+        {
+            "name": "Đồng bằng sông Cửu Long",
+            "focus": "Môi trường, nông nghiệp bền vững",
+            "priority": "MEDIUM"
+        },
+        {
+            "name": "TP.HCM",
+            "focus": "Cải tạo trường học, hỗ trợ người vô gia cư",
+            "priority": "MEDIUM"
+        }
+    ],
+    "success_metrics": {
+        "transparency_indicators": [
+            "Real-time financial tracking",
+            "Monthly impact reports",
+            "Beneficiary testimonials",
+            "Photo/video documentation",
+            "Third-party verification"
+        ],
+        "impact_measurement": [
+            "Number of students benefited",
+            "Infrastructure projects completed",
+            "Lives improved",
+            "Communities reached",
+            "Long-term sustainability"
+        ]
+    },
+    "database_structure": {
+        "events": "Sự kiện và dự án từ thiện",
+        "donations": "Quyên góp và giao dịch",
+        "blog_posts": "Bài viết và cập nhật dự án",
+        "products": "Sản phẩm charity shop",
+        "users": "Người dùng và tình nguyện viên",
+        "event_registrations": "Đăng ký tham gia sự kiện",
+        "orders": "Đơn hàng charity shop"
+    },
+    "key_insights": {
+        "education_priority": "Dự án giáo dục luôn được ưu tiên và có tỷ lệ thành công cao",
+        "infrastructure_urgency": "Các dự án cơ sở hạ tầng (nhà vệ sinh, nước sạch) có nhu cầu cấp bách",
+        "regional_focus": "Miền Trung và Tây Bắc là 2 khu vực trọng điểm",
+        "credibility_indicator": "Blog posts có lượt xem cao (>1000) thường là các dự án uy tín",
+        "community_engagement": "Mức độ tương tác cộng đồng cao thông qua blog và social media"
+    },
+    "response_guidelines": {
+        "tone": "Thân thiện, chân thành, đáng tin cậy",
+        "approach": "Dựa trên dữ liệu, khuyến khích hành động",
+        "personalization": "Phân tích intent và đưa ra gợi ý phù hợp",
+        "transparency": "Luôn cung cấp số liệu cụ thể và minh bạch",
+        "inspiration": "Tạo cảm hứng thông qua câu chuyện thực tế"
+    }
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test MoMo QR Donation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        button {
+            background: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 4px;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+        }
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+    </style>
+</head>
+<body>
+    <h1>Test MoMo QR Donation</h1>
+    
+    <form id="donationForm">
+        <div class="form-group">
+            <label>Tên người quyên góp:</label>
+            <input type="text" name="donor_name" value="Nguyễn Văn Test" required>
+        </div>
+        
+        <div class="form-group">
+            <label>Email:</label>
+            <input type="email" name="email" value="test@example.com" required>
+        </div>
+        
+        <div class="form-group">
+            <label>Số điện thoại:</label>
+            <input type="tel" name="phone" value="0912345678">
+        </div>
+        
+        <div class="form-group">
+            <label>Số tiền quyên góp:</label>
+            <input type="number" name="amount" value="50000" min="10000" required>
+        </div>
+        
+        <div class="form-group">
+            <label>Lời nhắn:</label>
+            <textarea name="message" rows="3">Test donation with QR code</textarea>
+        </div>
+        
+        <div class="form-group">
+            <label>Phương thức thanh toán:</label>
+            <select name="payment_method" required>
+                <option value="momo">MoMo QR Code</option>
+                <option value="vnpay">VNPay</option>
+                <option value="bank">Chuyển khoản</option>
+                <option value="cash">Tiền mặt</option>
+            </select>
+        </div>
+        
+        <button type="submit">Quyên góp ngay</button>
+    </form>
+    
+    <div id="result"></div>
+
+    <script>
+        document.getElementById('donationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const result = document.getElementById('result');
+            
+            result.innerHTML = '<p>Đang xử lý...</p>';
+            
+            fetch('process_donate.php', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.json())
+            .then(data => {
+                console.log('Response:', data);
+                
+                if (data.success) {
+                    result.innerHTML = `
+                        <div class="result success">
+                            <h3>Thành công!</h3>
+                            <p>${data.message}</p>
+                            ${data.payment_method ? `<p><strong>Phương thức:</strong> ${data.payment_method}</p>` : ''}
+                            ${data.amount ? `<p><strong>Số tiền:</strong> ${data.amount.toLocaleString()} VND</p>` : ''}
+                        </div>
+                    `;
+                } else {
+                    result.innerHTML = `
+                        <div class="result error">
+                            <h3>Có lỗi xảy ra</h3>
+                            <p>${data.message}</p>
+                            ${data.debug ? '<p><em>Debug mode enabled</em></p>' : ''}
+                        </div>
+                    `;
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                result.innerHTML = `
+                    <div class="result error">
+                        <h3>Lỗi kết nối</h3>
+                        <p>Không thể kết nối đến server: ${error.message}</p>
+                    </div>
+                `;
+            });
+        });
+    </script>
+</body>
+</html>
